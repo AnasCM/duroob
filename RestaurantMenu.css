@@ -80,3 +80,10 @@ output { display: inline-block; margin-top: 8px; font-weight: 700; color: #244b3
   .hero h2.hero-title { font-size: 35px; }
   .section-heading h2 { font-size: 27px; }
 }
+.price {
+  margin-top: 15px;
+  padding: 7px 18px;
+  color: #a85400;
+  background: wheat;
+  cursor: pointer;
+}
